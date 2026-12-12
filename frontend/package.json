@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "cyber-crew-threat-analyzer",
   "private": true,
   "version": "0.1.0",
@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
+    "@zxing/browser": "^0.2.1",
     "axios": "latest",
     "lucide-react": "latest",
     "react": "latest",
